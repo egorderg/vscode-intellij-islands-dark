@@ -28,6 +28,7 @@
     "tab.activeBorder": "#35538f",
     "tab.activeBorderTop": "#35538f",
     "tab.dragAndDropBorder": "#35538f",
+    "tab.border": "#00000000",
     "tab.hoverBorder": "#00000000",
     "tab.unfocusedActiveBackground": "#2b2d30",
     "tab.unfocusedActiveBorder": "#43454a",
