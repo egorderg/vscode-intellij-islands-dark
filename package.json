@@ -1,0 +1,22 @@
+{
+  "name": "rider-islands-dark",
+  "displayName": "rider-islands-dark",
+  "description": "IntelliJ Rider Islands Dark Theme for Visual Studio Code",
+  "version": "0.0.1",
+  "publisher": "EgorDergunov",
+  "engines": {
+    "vscode": "^1.105.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Islands Dark",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Islands Dark-color-theme.json"
+      }
+    ]
+  }
+}
