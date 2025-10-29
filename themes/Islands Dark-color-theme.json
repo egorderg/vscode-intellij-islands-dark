@@ -106,6 +106,7 @@
     "input.foreground": "#d7e0e0",
     "badge.background": "#548af7",
     "badge.foreground": "#ffffff",
+    "scrollbar.shadow": "#00000000",
 
     // Terminal
     "terminalCursor.foreground": "#f0f0f0",
